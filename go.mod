@@ -1,4 +1,4 @@
-module github.com/xmidt-org/webhook-schema
+module github.com/rdkcentral/webhook-schema
 
 go 1.20
 
