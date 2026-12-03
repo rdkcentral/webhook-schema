@@ -9,7 +9,7 @@ import (
 	"regexp"
 	"time"
 
-	"github.com/xmidt-org/urlegit"
+	"github.com/rdkcentral/urlegit"
 )
 
 var (
