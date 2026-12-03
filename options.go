@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/xmidt-org/urlegit"
+	"github.com/rdkcentral/urlegit"
 )
 
 // Error is an option that returns an error when called.

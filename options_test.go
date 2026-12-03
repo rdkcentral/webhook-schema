@@ -7,9 +7,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/rdkcentral/urlegit"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	"github.com/xmidt-org/urlegit"
 )
 
 var mockNow = func() time.Time {
