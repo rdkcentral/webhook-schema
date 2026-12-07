@@ -3,7 +3,7 @@ module github.com/rdkcentral/webhook-schema
 go 1.20
 
 require (
-	github.com/rdkcentral/urlegit v0.1.34
+	github.com/rdkcentral/urlegit v0.1.35
 	github.com/stretchr/testify v1.12.1
 )
 
